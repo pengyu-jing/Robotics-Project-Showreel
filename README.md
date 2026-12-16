@@ -15,7 +15,7 @@ All files are stored with **Git LFS**.
 | `Competition Video-Domestic competition.mp4` | Robocon 2023 — Chinese national competition | [`Robocon2023-Elephant-Robot`](https://github.com/pengyu-jing/Robocon2023-Elephant-Robot) |
 | `Drone-Demostration Video.mp4` | Chiyu A-60 agricultural spraying quadcopter, 50 L tank, ~90 kg class | [`Chiyu-A60-Spray-Drone`](https://github.com/pengyu-jing/Chiyu-A60-Spray-Drone) |
 | `A calligraphy robot-Domostration Video.mp4` | Brush calligraphy robot — 3R arm on a lead-screw linear stage | [`Calligraphy-Writing-Robot`](https://github.com/pengyu-jing/Calligraphy-Writing-Robot) |
-| `A seesaw robot-Domostration Video.mp4` | Seesaw balancing robot — three-wheel differential drive, nine-axis IMU | [`Seesaw-Balancing-Robot`](https://github.com/pengyu-jing/Seesaw-Balancing-Robot) |
+| `A seesaw robot-Domostration Video.mp4` | Seesaw balancing robot — three-wheel differential drive, nine-axis IMU | *no public repository* |
 | `Flexible exoskeleton device-Demostration Video.mp4` | Flexible exoskeleton device | *no public repository* |
 
 ## Repository structure
@@ -69,7 +69,6 @@ re-commit it as a plain file.
 - [`Robocon2023-Elephant-Robot`](https://github.com/pengyu-jing/Robocon2023-Elephant-Robot) — ABU Robocon 2023 R2 robot: swerve chassis, ring launchers, 17 in-house PCBs
 - [`Chiyu-A60-Spray-Drone`](https://github.com/pengyu-jing/Chiyu-A60-Spray-Drone) — agricultural spraying UAV: airframe CAD and Pixhawk interface boards
 - [`Calligraphy-Writing-Robot`](https://github.com/pengyu-jing/Calligraphy-Writing-Robot) — brush calligraphy robot: STM32F405, bus servos, linear stage
-- [`Seesaw-Balancing-Robot`](https://github.com/pengyu-jing/Seesaw-Balancing-Robot) — seesaw balancing robot: STM32F401, GY-953 IMU
 
 ## Note on filenames
 
