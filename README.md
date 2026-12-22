@@ -93,10 +93,6 @@ To fix this permanently, exclude `.gitattributes` from its own wildcard — add 
 line such as `.gitattributes -filter -diff -merge text` after the `*` rule and
 re-commit it as a plain file.
 
-## 🔗 Related repositories
-
-- [`Calligraphy-Writing-Robot`](https://github.com/pengyu-jing/Calligraphy-Writing-Robot) — brush calligraphy robot: STM32F405, bus servos, linear stage
-
 ## 📝 Note on filenames
 
 The directory and several files spell it *Demostration* / *Domostration* rather
