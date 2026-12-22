@@ -38,14 +38,14 @@ Click a preview to open the full video.
 
 ## 🎬 Index
 
-| Video | Project | Sources |
-|---|---|---|
-| `Competition Video-International Competition.mp4` | ABU Robocon 2023, *Casting Flowers over Angkor Wat* — international final | [`Robocon2023-Elephant-Robot`](https://github.com/pengyu-jing/Robocon2023-Elephant-Robot) |
-| `Competition Video-Domestic competition.mp4` | Robocon 2023 — Chinese national competition | [`Robocon2023-Elephant-Robot`](https://github.com/pengyu-jing/Robocon2023-Elephant-Robot) |
-| `Drone-Demostration Video.mp4` | Chiyu A-60 agricultural spraying quadcopter, 50 L tank, ~90 kg class | *no public repository* |
-| `A calligraphy robot-Domostration Video.mp4` | Brush calligraphy robot — 3R arm on a lead-screw linear stage | [`Calligraphy-Writing-Robot`](https://github.com/pengyu-jing/Calligraphy-Writing-Robot) |
-| `A seesaw robot-Domostration Video.mp4` | Seesaw balancing robot — three-wheel differential drive, nine-axis IMU | *no public repository* |
-| `Flexible exoskeleton device-Demostration Video.mp4` | Flexible exoskeleton device | *no public repository* |
+| Video | Project |
+|---|---|
+| `Competition Video-International Competition.mp4` | ABU Robocon 2023, *Casting Flowers over Angkor Wat* — international final |
+| `Competition Video-Domestic competition.mp4` | Robocon 2023 — Chinese national competition |
+| `Drone-Demostration Video.mp4` | Chiyu A-60 agricultural spraying quadcopter, 50 L tank, ~90 kg class |
+| `A calligraphy robot-Domostration Video.mp4` | Brush calligraphy robot — 3R arm on a lead-screw linear stage |
+| `A seesaw robot-Domostration Video.mp4` | Seesaw balancing robot — three-wheel differential drive, nine-axis IMU |
+| `Flexible exoskeleton device-Demostration Video.mp4` | Flexible exoskeleton device |
 
 ## 📁 Repository structure
 
