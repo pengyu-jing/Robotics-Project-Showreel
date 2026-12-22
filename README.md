@@ -95,7 +95,6 @@ re-commit it as a plain file.
 
 ## 🔗 Related repositories
 
-- [`Robocon2023-Elephant-Robot`](https://github.com/pengyu-jing/Robocon2023-Elephant-Robot) — ABU Robocon 2023 R2 robot: swerve chassis, ring launchers, 17 in-house PCBs
 - [`Calligraphy-Writing-Robot`](https://github.com/pengyu-jing/Calligraphy-Writing-Robot) — brush calligraphy robot: STM32F405, bus servos, linear stage
 
 ## 📝 Note on filenames
