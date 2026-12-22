@@ -10,9 +10,6 @@
 </p>
 
 Demonstration and competition footage for the robotics projects in this account.
-Each video is the working proof for a repository that holds the design files — the
-CAD, firmware and PCB sources live there; the evidence that any of it ran lives
-here.
 
 All files are stored with **Git LFS**.
 
@@ -54,9 +51,7 @@ Demostration Videos/           all six clips, MP4, Git LFS
 .gitattributes                 LFS tracking rules
 ```
 
-Flat by design: this is an index, not a project. Nothing here is built or run —
-the directory exists so that each source repository can link to a stable URL for
-its footage rather than embedding large binaries of its own.
+Flat by design: this is an index, not a project.
 
 ## 📥 Getting the files (Git LFS)
 
